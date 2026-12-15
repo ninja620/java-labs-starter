@@ -19,7 +19,7 @@ public final class Stack<T> {
         }
         return storage.remove(storage.size() - 1); // -1 т.к списки с 0
     }
-
+    // Читаем вершину
     public T peek() {
         if (isEmpty()) {
             throw new NoSuchElementException("Стек пуст!");
